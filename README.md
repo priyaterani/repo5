@@ -2,3 +2,5 @@
 program5
 Kind
 passion
+kid
+nature
